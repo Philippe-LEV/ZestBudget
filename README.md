@@ -3,10 +3,7 @@
   <h1>ZestBudget</h1>
   <p><strong>Logiciel libre et gratuit de gestion de budget personnel multi-comptes.</strong></p>
   <p>
-    <a href="https://github.com">Télécharger</a> •
-    <a href="https://VOTRE_PSEUDO.github.io/ZestBudget/">Site Web</a> •
-    <a href="https://VOTRE_PSEUDO.github.io/ZestBudget/privacy.html">Confidentialité</a> •
-    <a href="https://VOTRE_PSEUDO.github.io/ZestBudget/term.html">Conditions</a>
+
   </p>
 </div>
 
