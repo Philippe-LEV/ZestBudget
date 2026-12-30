@@ -30,11 +30,11 @@
 
 | Opérations & Pointage | Gestion des Comptes |
 | :---: | :---: |
-| ![Opérations](docs/captures/operation.png) | ![Comptes](docs/captures/compte.png) |
+| ![Opérations](captures/operation.png) | ![Comptes](captures/compte.png) |
 
 | Échéancier récurrent | Tiers & Catégories |
 | :---: | :---: |
-| ![Échéancier](docs/captures/echeancier.png) | ![Tiers](docs/captures/tiers.png) |
+| ![Échéancier](captures/echeancier.png) | ![Tiers](captures/tiers.png) |
 
 ---
 
